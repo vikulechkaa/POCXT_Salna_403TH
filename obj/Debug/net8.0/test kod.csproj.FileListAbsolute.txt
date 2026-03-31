@@ -1,0 +1,14 @@
+C:\test kod\bin\Debug\net8.0\test kod.exe
+C:\test kod\bin\Debug\net8.0\test kod.deps.json
+C:\test kod\bin\Debug\net8.0\test kod.runtimeconfig.json
+C:\test kod\bin\Debug\net8.0\test kod.dll
+C:\test kod\bin\Debug\net8.0\test kod.pdb
+C:\test kod\obj\Debug\net8.0\test kod.GeneratedMSBuildEditorConfig.editorconfig
+C:\test kod\obj\Debug\net8.0\test kod.AssemblyInfoInputs.cache
+C:\test kod\obj\Debug\net8.0\test kod.AssemblyInfo.cs
+C:\test kod\obj\Debug\net8.0\test kod.csproj.CoreCompileInputs.cache
+C:\test kod\obj\Debug\net8.0\test kod.dll
+C:\test kod\obj\Debug\net8.0\refint\test kod.dll
+C:\test kod\obj\Debug\net8.0\test kod.pdb
+C:\test kod\obj\Debug\net8.0\test kod.genruntimeconfig.cache
+C:\test kod\obj\Debug\net8.0\ref\test kod.dll
